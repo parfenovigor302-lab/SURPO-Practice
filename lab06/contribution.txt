@@ -1,0 +1,3 @@
+Remote repository collaboration
+Contribution submitted through a fork.
+Changes prepared for integration into the main project.
