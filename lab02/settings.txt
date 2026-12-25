@@ -1,1 +1,3 @@
-Interface configuration: light theme
+Available interface themes:
+Light theme
+Dark theme
